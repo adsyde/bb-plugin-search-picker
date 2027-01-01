@@ -1,9 +1,30 @@
 {
-  "name":"bb-plugin-search-picker",
-  "version":"0.1.0",
-  "type":"module",
-  "keywords":["bb-plugin"],
-  "engines":{"bb":">=0.52","bbPluginSdk":">=0.6.343"},
-  "bb":{"name":"Search Picker","description":"Perplexity Search model menu","branding":{"icon":"Search"},"app":"./app.tsx","server":"./server.ts"},
-  "devDependencies":{"@get-bb/plugin-sdk":"0.6.343","@types/react":"^19.0.0","typescript":"^5.7.0"}
+  "name": "bb-plugin-search-picker",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin"
+  ],
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.343"
+  },
+  "bb": {
+    "name": "Search Picker",
+    "description": "Perplexity Search model menu",
+    "branding": {
+      "icon": "Search"
+    },
+    "app": "./app.tsx",
+    "server": "./server.ts"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.343",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
 }
